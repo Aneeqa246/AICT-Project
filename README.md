@@ -1,4 +1,8 @@
 # AICT-Project
 Assignment-Fix submission folder
 ## Getting Started
-Place your work in the drafts/ folder.
+# Submission Checklist
+
+- [ ] Task completed
+- [ ] File placed in correct folder
+- [ ] README checked

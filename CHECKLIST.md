@@ -1,5 +1,5 @@
 # Submission Checklist
 
 - [ ] Task completed
-- [ ] File placed in correct folder
+- [ ] File placed in draft/ folder
 - [ ] README checked
